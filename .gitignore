@@ -1,0 +1,19 @@
+# 不必要的文件/文件夹
+meme-match-extracted/
+.DS_Store
+Thumbs.db
+*.bak
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 备份文件
+*.backup
+*.old
+
+# 本地配置
+local.json
+config.local.json
